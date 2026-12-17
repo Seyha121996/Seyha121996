@@ -1,6 +1,7 @@
 # Tha Seyha
 
-**Senior Flutter Developer at Turbotech · Android & iOS**
+**Senior Flutter Developer at Turbotech · Android & iOS**  
+September 7, 2025 – Present
 
 I’ve been building Flutter apps since 2021, from real-time chat and delivery tracking to point-of-sale systems. My work spans Dart, native Android features in Kotlin, and mobile payments with ABA and KESS.
 
