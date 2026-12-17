@@ -1,21 +1,32 @@
 # Tha Seyha
 
-**Senior Flutter Developer · Android & iOS**
+**Flutter Developer · Android & iOS**
 
-I build mobile apps in Khmer and English. My work ranges from helping farmers pick up a lesson where they left off to opening the right conversation when someone taps a notification.
+I’ve been building Flutter apps since 2021. At **GPAS.IO**, I work on delivery and point-of-sale apps, integrate KESS payments, and connect Flutter to native Android features through Kotlin platform channels.
 
 ![Flutter](https://img.shields.io/badge/Flutter-075985?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0369A1?style=flat-square&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-6843B5?style=flat-square&logo=kotlin&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-983A12?style=flat-square&logo=firebase&logoColor=white)
 
-## What I build
+## Experience
 
-- **Real-time chat** — Tinode messaging with paginated history, read receipts, image sharing and push notifications.
-- **Loyalty and commerce** — Digital membership cards, reward redemption, order tracking and ABA payment integration.
-- **Learning tools** — Khmer course navigation, assessments and progress reports for farmers.
+| Period | Role | Selected work |
+| --- | --- | --- |
+| 2025–present | **GPAS.IO** · Mid-level Flutter Developer | Delivery and point-of-sale apps, KESS payments, and native Android integration |
+| 2023–2024 | **SIS KH** · Flutter Developer | Real estate and resident apps, including Ratanak Apartment, with work on ABA payments and deep links |
+| 2021–2023 | **IDG Software** · Flutter Developer | E-commerce, seller, booking, and asset management apps using GetX, Firebase, and REST APIs |
+| 2019–2020 | **J Trust Royal Bank** · Programming Intern | Internal ASP.NET tools for bank staff |
 
-## How I work
+## Mobile engineering
 
-I use **BLoC and Cubit** for application state, **Flutter Hooks** for widget lifecycles and **AutoRoute** for navigation. I keep API calls behind typed **Dio and Retrofit** clients so I can test how screens respond to slow connections, expired sessions and retries.
+- **Payments and native features** — I’ve integrated ABA and KESS payment gateways and used Flutter’s `MethodChannel` to call Kotlin code from Dart.
+- **Messaging and navigation** — I’ve built Tinode chat with message history, read receipts, and image sharing. Tapping a push notification opens the relevant conversation.
+- **Architecture and APIs** — I use BLoC, Riverpod, or GetX for state management and Dio with Retrofit for typed REST clients.
+- **Testing and releases** — I write unit, widget, and integration tests and have published apps on Google Play and the Apple App Store.
 
 ## Public code
 
 [Flutter portfolio](https://github.com/Seyha121996/seyhatha) · [Compose UI](https://github.com/Seyha121996/compose_ui) · [Kotlin project](https://github.com/Seyha121996/kotlin-project)
+
+---
+
+**Education** · Management Information Systems, SETEC Institute (2015–2019)  
+**Languages** · Khmer and English
