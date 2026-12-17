@@ -12,7 +12,7 @@ I’ve been building Flutter apps since 2021, from real-time chat and delivery t
 | Period | Role | Selected work |
 | --- | --- | --- |
 | From 2025 | **GPAS.IO** · Mid-level Flutter Developer | Delivery and point-of-sale apps, KESS payments, and native Android integration |
-| 2023–2024 | **SIS KH** · Flutter Developer | Built **BPM Studion App**, **Resident App**, **Ratanak Apartment App**, and other real estate apps. Integrated ABA payments and deep links. |
+| 2023–2024 | **SIS KH** · Flutter Developer | Built **BPM Studio App**, **GenM App**, **Amory App**, **Resident App**, **Ratanak Apartment App**, and other real estate apps. Integrated ABA payments and deep links. |
 | 2021–2023 | **IDG Software** · Flutter Developer | E-commerce, seller, booking, and asset management apps using GetX, Firebase, and REST APIs |
 | 2019–2020 | **J Trust Royal Bank** · Programming Intern | Internal ASP.NET tools for bank staff |
 
