@@ -1,16 +1,16 @@
 # Tha Seyha
 
-**Flutter Developer · Android & iOS**
+**Senior Flutter Developer at Turbotech · Android & iOS**
 
-I’ve been building Flutter apps since 2021. At **GPAS.IO**, I work on delivery and point-of-sale apps, integrate KESS payments, and connect Flutter to native Android features through Kotlin platform channels.
+I’ve been building Flutter apps since 2021, from real-time chat and delivery tracking to point-of-sale systems. My work spans Dart, native Android features in Kotlin, and mobile payments with ABA and KESS.
 
 ![Flutter](https://img.shields.io/badge/Flutter-075985?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0369A1?style=flat-square&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-6843B5?style=flat-square&logo=kotlin&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-983A12?style=flat-square&logo=firebase&logoColor=white)
 
-## Experience
+## Previous experience
 
 | Period | Role | Selected work |
 | --- | --- | --- |
-| 2025–present | **GPAS.IO** · Mid-level Flutter Developer | Delivery and point-of-sale apps, KESS payments, and native Android integration |
+| From 2025 | **GPAS.IO** · Mid-level Flutter Developer | Delivery and point-of-sale apps, KESS payments, and native Android integration |
 | 2023–2024 | **SIS KH** · Flutter Developer | Real estate and resident apps, including Ratanak Apartment, with work on ABA payments and deep links |
 | 2021–2023 | **IDG Software** · Flutter Developer | E-commerce, seller, booking, and asset management apps using GetX, Firebase, and REST APIs |
 | 2019–2020 | **J Trust Royal Bank** · Programming Intern | Internal ASP.NET tools for bank staff |
